@@ -1,5 +1,31 @@
 # RF Observatory
 
+Quan sát tín hiệu thu được trong giao diện đo thử nghiệm.
+
+**ESP32-S3 · C++**　·　[Trang dự án](https://minhduchd-mds.github.io/rf-observatory/)　·　[CI](https://github.com/minhduchd-mds/esp32-rf-high-frequency/actions)
+
+## Trải nghiệm chính
+
+Chọn nguồn dữ liệu → Đọc đồ thị → Đối chiếu mẫu.
+
+> Chỉ thu thụ động. Thiết bị chưa được hiệu chuẩn phòng thí nghiệm.
+
+## Bắt đầu
+
+Sau khi chuẩn bị môi trường theo tài liệu bên dưới, chạy từ thư mục gốc.
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1 --directory web
+```
+
+## Cấu trúc chính
+
+[`core/`](core/)　·　[`firmware/`](firmware/)　·　[`web/`](web/)
+
+---
+
+## Tài liệu kỹ thuật
+
 Passive RF measurement and space-science workspace built around a portable C++17 scan engine, ESP-IDF firmware, deterministic simulation, browser mission console and an ESP32-S3 on-device HTTPS console.
 
 **Current software version: v0.10.0.** Physical space observations still require a suitable receive-only RF front end / SDR, antenna, filtering and calibration.
@@ -103,4 +129,3 @@ Read [Device HTTPS](docs/device-https.md), [Weak Signal Lab](docs/weak-signal-la
 ## Scope boundary
 
 RF Observatory is receive-only scientific instrumentation. It does not implement RF transmission, jamming, communications interception/decryption, weapon guidance or military target tracking.
-
