@@ -1,26 +1,22 @@
 # RF Observatory
 
-Quan sát tín hiệu thu được trong giao diện đo thử nghiệm.
+> Passive scientific visualization · Software research prototype v0.10.0
 
-**ESP32-S3 · C++**　·　[Trang dự án](https://minhduchd-mds.github.io/rf-observatory/)　·　[CI](https://github.com/minhduchd-mds/esp32-rf-high-frequency/actions)
+RF Observatory là không gian nghiên cứu phần mềm **chỉ thu thụ động**, giúp xem và đối chiếu dữ liệu mẫu. Đây không phải bằng chứng về chất lượng đo đạc, quan sát vật lý hay hiệu chuẩn thiết bị.
+
+| Đã có trong phần mềm | Chưa được xác nhận |
+| --- | --- |
+| Giao diện trực quan, dữ liệu mô phỏng, nhập/xuất bản ghi và so sánh | Đo đạc vật lý, hiệu chuẩn phòng thí nghiệm và trải nghiệm người dùng |
+
+[Trang dự án](https://minhduchd-mds.github.io/rf-observatory/) · [CI](https://github.com/minhduchd-mds/esp32-rf-high-frequency/actions) · [Project 2027 design & evidence](docs/PROJECT_2027_SHOWCASE.md)
 
 ## Trải nghiệm chính
 
-Chọn nguồn dữ liệu → Đọc đồ thị → Đối chiếu mẫu.
-
-> Chỉ thu thụ động. Thiết bị chưa được hiệu chuẩn phòng thí nghiệm.
-
-## Bắt đầu
-
-Sau khi chuẩn bị môi trường theo tài liệu bên dưới, chạy từ thư mục gốc.
-
-```sh
-python3 -m http.server 8080 --bind 127.0.0.1 --directory web
-```
+Chọn dữ liệu mẫu → Đọc đồ thị → Đối chiếu bản ghi. Giao diện showcase phải ghi rõ nguồn dữ liệu và phân biệt minh họa với kết quả thực tế.
 
 ## Cấu trúc chính
 
-[`core/`](core/)　·　[`firmware/`](firmware/)　·　[`web/`](web/)
+[`core/`](core/) · [`firmware/`](firmware/) · [`web/`](web/)
 
 ---
 
